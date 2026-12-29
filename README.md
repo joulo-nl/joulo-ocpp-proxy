@@ -73,6 +73,10 @@ npm run build
 PRIMARY_CSMS_URL=wss://your-csms.example.com/ocpp npm start
 ```
 
+### Using Home Assistant
+
+On HA OS, install the [add-on wrapper](https://github.com/MI-Services/addon-ocpp-proxy) and point the charge point at `ws://<ha-host>:9000`.
+
 ## Configuration
 
 All configuration is done through environment variables:
